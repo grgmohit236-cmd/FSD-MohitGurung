@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bootstrap Framework | Mohit Gurung</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+<!-- Navigation bar (same on every page) -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top site-nav">
+ <div class="container">
+  <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-code-slash me-2"></i>Mohit Gurung</a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+  <div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="full-stack.html">Full Stack Development</a></li><li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li><li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li><li class="nav-item"><a class="nav-link active" href="bootstrap.html">Bootstrap</a></li><li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li></ul></div>
+ </div>
+</nav>
+<header class="page-hero"><div class="container"><i class="bi bi-bootstrap display-4"></i><h1>Bootstrap Framework</h1><p class="lead mb-0">A mobile-first framework for fast, responsive design</p></div></header><main class="container py-5"><div class="row g-4"><div class="col-md-6"><div class="card topic h-100"><div class="card-body"><h3 class="h5">What is Bootstrap?</h3><p>Bootstrap is a free, open-source CSS and JavaScript framework for building responsive, mobile-first websites. It provides ready-made classes and components so developers do not write all the CSS themselves.</p></div></div></div><div class="col-md-6"><div class="card topic h-100"><div class="card-body"><h3 class="h5">Why it is used</h3><p>It saves time, gives a consistent professional look, works on all major browsers and is well documented. It is popular in industry for prototypes and real projects.</p></div></div></div><div class="col-md-6"><div class="card topic h-100"><div class="card-body"><h3 class="h5">Advantages</h3><ul><li>Fast development.</li><li>Responsive by default.</li><li>Large community and documentation.</li><li>Many components (navbar, modal, carousel).</li></ul></div></div></div><div class="col-md-6"><div class="card topic h-100"><div class="card-body"><h3 class="h5">Disadvantages</h3><ul><li>Many sites look similar unless customised.</li><li>Large CSS file if unused parts are included.</li><li>Overriding default styles can be difficult.</li></ul></div></div></div><div class="col-md-6"><div class="card topic h-100"><div class="card-body"><h3 class="h5">Grid system</h3><p>The grid uses a <code>container</code>, <code>row</code> and up to <strong>12 columns</strong>. For example <code>col-md-4</code> takes 4 of 12 columns (one third) on medium screens and up. Columns stack vertically on smaller screens.</p></div></div></div><div class="col-md-6"><div class="card topic h-100"><div class="card-body"><h3 class="h5">Responsive breakpoints</h3><p>xs (&lt;576px), <code>sm</code> (&ge;576px), <code>md</code> (&ge;768px), <code>lg</code> (&ge;992px), <code>xl</code> (&ge;1200px) and <code>xxl</code> (&ge;1400px). Classes such as <code>col-lg-6</code> apply from that size upward.</p></div></div></div><div class="col-md-6"><div class="card topic h-100"><div class="card-body"><h3 class="h5">Components</h3><p><strong>Navbar</strong> for navigation, <strong>buttons</strong> (<code>btn btn-success</code>), <strong>cards</strong> for content blocks, <strong>alerts</strong> for messages and <strong>forms</strong> (<code>form-control</code>). All of them are used in this portfolio.</p></div></div></div><div class="col-md-6"><div class="card topic h-100"><div class="card-body"><h3 class="h5">Utility classes</h3><p>Small classes that do one job: spacing (<code>mt-3</code>, <code>p-4</code>), text (<code>text-center</code>, <code>fw-bold</code>), colour (<code>bg-success</code>), display (<code>d-flex</code>) and shadows (<code>shadow-sm</code>).</p></div></div></div></div><section class="demo my-5"><h2 class="h3 mb-3"><i class="bi bi-play-circle-fill me-2"></i>Practical demonstration: Responsive navbar, alert and cards</h2>
+<div class="row g-4"><div class="col-lg-6"><h3 class="h6">1. Working output</h3><div class="demo-output"><nav class="navbar navbar-expand navbar-dark bg-success rounded mb-3"><div class="container-fluid"><a class="navbar-brand" href="#">Demo</a><ul class="navbar-nav"><li class="nav-item"><a class="nav-link active" href="#">Home</a></li><li class="nav-item"><a class="nav-link" href="#">About</a></li></ul></div></nav>
+<div class="alert alert-success py-2">This is a Bootstrap alert.</div>
+<div class="row g-3">
+<div class="col-12 col-sm-6"><div class="card shadow-sm h-100"><div class="card-body"><h5 class="card-title"><i class="bi bi-lightning"></i> Fast</h5><p class="card-text">Ready-made components.</p><a href="#" class="btn btn-success btn-sm rounded-pill">Button</a></div></div></div>
+<div class="col-12 col-sm-6"><div class="card shadow-sm h-100"><div class="card-body"><h5 class="card-title"><i class="bi bi-phone"></i> Responsive</h5><p class="card-text">Cards stack on phones.</p><a href="#" class="btn btn-outline-success btn-sm rounded-pill">Button</a></div></div></div></div></div></div>
+<div class="col-lg-6"><h3 class="h6">2. Source code (HTML + Bootstrap classes)</h3><pre class="code"><code>&lt;nav class=&quot;navbar navbar-expand navbar-dark bg-success rounded mb-3&quot;&gt;
+  &lt;div class=&quot;container-fluid&quot;&gt;
+    &lt;a class=&quot;navbar-brand&quot; href=&quot;#&quot;&gt;Demo&lt;/a&gt;
+    &lt;ul class=&quot;navbar-nav&quot;&gt;
+      &lt;li class=&quot;nav-item&quot;&gt;&lt;a class=&quot;nav-link active&quot; href=&quot;#&quot;&gt;Home&lt;/a&gt;&lt;/li&gt;
+      &lt;li class=&quot;nav-item&quot;&gt;&lt;a class=&quot;nav-link&quot; href=&quot;#&quot;&gt;About&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/div&gt;
+&lt;/nav&gt;
+&lt;div class=&quot;alert alert-success py-2&quot;&gt;This is a Bootstrap alert.&lt;/div&gt;
+&lt;div class=&quot;row g-3&quot;&gt;
+  &lt;div class=&quot;col-12 col-sm-6&quot;&gt;
+    &lt;div class=&quot;card shadow-sm h-100&quot;&gt;
+      &lt;div class=&quot;card-body&quot;&gt;
+        &lt;h5 class=&quot;card-title&quot;&gt;Fast&lt;/h5&gt;
+        &lt;p class=&quot;card-text&quot;&gt;Ready-made components.&lt;/p&gt;
+        &lt;a href=&quot;#&quot; class=&quot;btn btn-success btn-sm rounded-pill&quot;&gt;Button&lt;/a&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;col-12 col-sm-6&quot;&gt; ...second card... &lt;/div&gt;
+&lt;/div&gt;</code></pre></div></div>
+<div class="row g-4 mt-1"><div class="col-lg-6"><h3 class="h6">3. How the code works</h3><p><code>navbar</code> and <code>bg-success</code> build a green navigation bar. <code>alert alert-success</code> makes a message box. The <code>row</code> with <code>col-12 col-sm-6</code> shows one card per line on phones and two side by side from the small breakpoint. <code>g-3</code> adds gaps and <code>shadow-sm</code> adds a light shadow. Resize your browser window to see it change.</p></div>
+<div class="col-lg-6"><h3 class="h6">4. What this proves</h3><p>I can use the Bootstrap grid, breakpoints, components and utility classes to build a responsive layout without writing custom CSS. This whole portfolio uses the same approach.</p></div></div></section></main>
+<!-- Footer -->
+<footer class="site-footer pt-5 pb-3 mt-5">
+ <div class="container"><div class="row g-4">
+  <div class="col-md-5"><h5><i class="bi bi-code-slash me-2"></i>Mohit Gurung</h5>
+   <p class="small">A student ePortfolio showing what I have learned about the web, HTML, CSS, Bootstrap and JavaScript.</p>
+   <div class="social"><a href="https://www.facebook.com" aria-label="Facebook" target="_blank" rel="noopener"><i class="bi bi-facebook"></i></a><a href="https://www.instagram.com" aria-label="Instagram" target="_blank" rel="noopener"><i class="bi bi-instagram"></i></a><a href="https://github.com" aria-label="GitHub" target="_blank" rel="noopener"><i class="bi bi-github"></i></a><a href="https://www.linkedin.com" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i></a></div></div>
+  <div class="col-md-3"><h6>Quick links</h6><ul class="list-unstyled small"><li><a href="index.html">Home</a></li><li><a href="full-stack.html">Full Stack Development</a></li><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="bootstrap.html">Bootstrap</a></li><li><a href="javascript.html">JavaScript</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+  <div class="col-md-4"><h6>Get in touch</h6><ul class="list-unstyled small"><li><a href="mailto:grgmohit236@gmail.com">grgmohit236@gmail.com</a></li><li>Bharatpur-19, Chitwan</li><li>ISMT College, Chitwan</li></ul></div>
+ </div><hr><p class="text-center small mb-0">&copy; <span id="year">2026</span> Mohit Gurung. All rights reserved.</p></div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

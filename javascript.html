@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JavaScript | Mohit Gurung</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+<!-- Navigation bar (same on every page) -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top site-nav">
+ <div class="container">
+  <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-code-slash me-2"></i>Mohit Gurung</a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+  <div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="full-stack.html">Full Stack Development</a></li><li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li><li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li><li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li><li class="nav-item"><a class="nav-link active" href="javascript.html">JavaScript</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li></ul></div>
+ </div>
+</nav>
+<header class="page-hero"><div class="container"><i class="bi bi-filetype-js display-4"></i><h1>JavaScript</h1><p class="lead mb-0">The language that makes web pages interactive</p></div></header><main class="container py-5"><div class="row g-4"><div class="col-md-6"><div class="card topic h-100"><div class="card-body"><h3 class="h5">What is JavaScript?</h3><p>JavaScript is a programming language that runs in the browser (and on servers with Node.js). It adds behaviour to web pages, such as responding to clicks, changing content and checking forms.</p></div></div></div><div class="col-md-6"><div class="card topic h-100"><div class="card-body"><h3 class="h5">Why it is important</h3><p>HTML gives structure and CSS gives style, but only JavaScript makes pages interactive. It is also needed for modern features such as animations, live updates and communication with APIs.</p></div></div></div><div class="col-md-6"><div class="card topic h-100"><div class="card-body"><h3 class="h5">Variables</h3><p><code>var</code> is the old style and has function scope. <code>let</code> declares a variable that can change. <code>const</code> declares a value that cannot be reassigned. Modern code prefers <code>const</code> and <code>let</code>.</p></div></div></div><div class="col-md-6"><div class="card topic h-100"><div class="card-body"><h3 class="h5">Data types and operators</h3><p>Types include string, number, boolean, null, undefined, array and object. Operators include arithmetic (<code>+ - * /</code>), comparison (<code>=== &gt;</code>) and logical (<code>&amp;&amp; || !</code>).</p></div></div></div><div class="col-md-6"><div class="card topic h-100"><div class="card-body"><h3 class="h5">Conditions and loops</h3><p><code>if / else</code> and <code>switch</code> choose which code to run. <code>for</code> and <code>while</code> loops repeat code, for example to process every item in a list.</p></div></div></div><div class="col-md-6"><div class="card topic h-100"><div class="card-body"><h3 class="h5">Functions</h3><p>A function is a reusable block of code that can take inputs (parameters) and return an output. Example: <code>function add(a, b) { return a + b; }</code>.</p></div></div></div><div class="col-md-6"><div class="card topic h-100"><div class="card-body"><h3 class="h5">Arrays and objects</h3><p>An array is an ordered list: <code>["HTML", "CSS"]</code>. An object stores named values: <code>{ name: "Sam", age: 21 }</code>.</p></div></div></div><div class="col-md-6"><div class="card topic h-100"><div class="card-body"><h3 class="h5">DOM, events and validation</h3><p>The DOM is the page represented as objects. Methods like <code>getElementById</code> select elements and <code>textContent</code> changes them. Events (<code>click</code>, <code>submit</code>) trigger functions. Form validation checks input before it is accepted.</p></div></div></div></div><div class="my-4"><h3 class="h6">Core language features</h3><pre class="code"><code>const skills = [&quot;HTML&quot;, &quot;CSS&quot;, &quot;JavaScript&quot;];   // array
+const student = { name: &quot;Sam&quot;, year: 2 };          // object
+let total = 0;                                     // variable
+
+for (let i = 0; i &lt; skills.length; i++) {          // loop
+  console.log(i + 1 + &quot;. &quot; + skills[i]);
+}
+function greet(person) {                           // function
+  if (person.year &gt; 1) { return &quot;Hello &quot; + person.name + &quot;, welcome back&quot;; }
+  else { return &quot;Hello &quot; + person.name; }          // condition
+}
+console.log(greet(student));</code></pre><p>The loop prints a numbered list of skills (1. HTML, 2. CSS, 3. JavaScript). The function checks the student's year and prints "Hello Sam, welcome back".</p></div><div class="my-4"><h3 class="h6">Form validation example</h3><pre class="code"><code>form.addEventListener(&quot;submit&quot;, function (event) {
+  event.preventDefault();                       // stop the page reloading
+  const email = emailInput.value.trim();
+  if (!email.includes(&quot;@&quot;)) {
+    error.textContent = &quot;Please enter a valid email.&quot;;
+  } else {
+    error.textContent = &quot;&quot;;
+  }
+});</code></pre><p>The submit event is intercepted, the value is read and tested, and an error message is shown if the rule fails. A working version is on the <a href="contact.html">Contact page</a>.</p></div><section class="demo my-5"><h2 class="h3 mb-3"><i class="bi bi-play-circle-fill me-2"></i>Practical demonstration: Counter and calculator</h2>
+<div class="row g-4"><div class="col-lg-6"><h3 class="h6">1. Working output</h3><div class="demo-output"><div class="text-center">
+<h4>Counter</h4><div class="display-4 fw-bold text-success" id="count">0</div>
+<button class="btn btn-danger rounded-pill" id="dec">&minus;</button> <button class="btn btn-secondary rounded-pill" id="rst">Reset</button> <button class="btn btn-success rounded-pill" id="inc">+</button>
+<p id="countMsg" class="small mt-2 mb-3"></p><hr>
+<h4>Calculator</h4>
+<div class="input-group mb-2"><input type="number" id="n1" class="form-control" placeholder="Number 1"><select id="op" class="form-select"><option>+</option><option>-</option><option>*</option><option>/</option></select><input type="number" id="n2" class="form-control" placeholder="Number 2"></div>
+<button class="btn btn-success rounded-pill" id="calc">Calculate</button><p id="result" class="fw-bold mt-2 mb-0"></p></div>
+<script>
+(function(){
+ let count = 0;
+ const out = document.getElementById("count"), msg = document.getElementById("countMsg");
+ function show(){ out.textContent = count;
+   if (count > 0) msg.textContent = "Positive number";
+   else if (count < 0) msg.textContent = "Negative number";
+   else msg.textContent = "Zero"; }
+ document.getElementById("inc").addEventListener("click", function(){ count++; show(); });
+ document.getElementById("dec").addEventListener("click", function(){ count--; show(); });
+ document.getElementById("rst").addEventListener("click", function(){ count = 0; show(); });
+ show();
+ document.getElementById("calc").addEventListener("click", function(){
+   const a = parseFloat(document.getElementById("n1").value);
+   const b = parseFloat(document.getElementById("n2").value);
+   const op = document.getElementById("op").value;
+   const r = document.getElementById("result");
+   if (isNaN(a) || isNaN(b)) { r.textContent = "Please enter two valid numbers."; return; }
+   if (op === "/" && b === 0) { r.textContent = "Error: cannot divide by zero."; return; }
+   const ans = op === "+" ? a + b : op === "-" ? a - b : op === "*" ? a * b : a / b;
+   r.textContent = a + " " + op + " " + b + " = " + ans;
+ });
+})();
+</script></div></div>
+<div class="col-lg-6"><h3 class="h6">2. Source code (JavaScript)</h3><pre class="code"><code>(function(){
+ let count = 0;
+ const out = document.getElementById(&quot;count&quot;), msg = document.getElementById(&quot;countMsg&quot;);
+ function show(){ out.textContent = count;
+   if (count &gt; 0) msg.textContent = &quot;Positive number&quot;;
+   else if (count &lt; 0) msg.textContent = &quot;Negative number&quot;;
+   else msg.textContent = &quot;Zero&quot;; }
+ document.getElementById(&quot;inc&quot;).addEventListener(&quot;click&quot;, function(){ count++; show(); });
+ document.getElementById(&quot;dec&quot;).addEventListener(&quot;click&quot;, function(){ count--; show(); });
+ document.getElementById(&quot;rst&quot;).addEventListener(&quot;click&quot;, function(){ count = 0; show(); });
+ show();
+ document.getElementById(&quot;calc&quot;).addEventListener(&quot;click&quot;, function(){
+   const a = parseFloat(document.getElementById(&quot;n1&quot;).value);
+   const b = parseFloat(document.getElementById(&quot;n2&quot;).value);
+   const op = document.getElementById(&quot;op&quot;).value;
+   const r = document.getElementById(&quot;result&quot;);
+   if (isNaN(a) || isNaN(b)) { r.textContent = &quot;Please enter two valid numbers.&quot;; return; }
+   if (op === &quot;/&quot; &amp;&amp; b === 0) { r.textContent = &quot;Error: cannot divide by zero.&quot;; return; }
+   const ans = op === &quot;+&quot; ? a + b : op === &quot;-&quot; ? a - b : op === &quot;*&quot; ? a * b : a / b;
+   r.textContent = a + &quot; &quot; + op + &quot; &quot; + b + &quot; = &quot; + ans;
+ });
+})();</code></pre></div></div>
+<div class="row g-4 mt-1"><div class="col-lg-6"><h3 class="h6">3. How the code works</h3><p>The counter stores a number in <code>let count</code>. Each button has an event listener that changes the variable, then <code>show()</code> updates the page and uses if / else if / else to describe the number. The calculator reads two inputs, converts them with <code>parseFloat</code>, validates them (empty values and division by zero), chooses the operation with a conditional expression and writes the answer to the page.</p></div>
+<div class="col-lg-6"><h3 class="h6">4. What this proves</h3><p>I can use variables, functions, conditions, events, DOM manipulation and input validation to build working interactive features.</p></div></div></section></main>
+<!-- Footer -->
+<footer class="site-footer pt-5 pb-3 mt-5">
+ <div class="container"><div class="row g-4">
+  <div class="col-md-5"><h5><i class="bi bi-code-slash me-2"></i>Mohit Gurung</h5>
+   <p class="small">A student ePortfolio showing what I have learned about the web, HTML, CSS, Bootstrap and JavaScript.</p>
+   <div class="social"><a href="https://www.facebook.com" aria-label="Facebook" target="_blank" rel="noopener"><i class="bi bi-facebook"></i></a><a href="https://www.instagram.com" aria-label="Instagram" target="_blank" rel="noopener"><i class="bi bi-instagram"></i></a><a href="https://github.com" aria-label="GitHub" target="_blank" rel="noopener"><i class="bi bi-github"></i></a><a href="https://www.linkedin.com" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i></a></div></div>
+  <div class="col-md-3"><h6>Quick links</h6><ul class="list-unstyled small"><li><a href="index.html">Home</a></li><li><a href="full-stack.html">Full Stack Development</a></li><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="bootstrap.html">Bootstrap</a></li><li><a href="javascript.html">JavaScript</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+  <div class="col-md-4"><h6>Get in touch</h6><ul class="list-unstyled small"><li><a href="mailto:grgmohit236@gmail.com">grgmohit236@gmail.com</a></li><li>Bharatpur-19, Chitwan</li><li>ISMT College, Chitwan</li></ul></div>
+ </div><hr><p class="text-center small mb-0">&copy; <span id="year">2026</span> Mohit Gurung. All rights reserved.</p></div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

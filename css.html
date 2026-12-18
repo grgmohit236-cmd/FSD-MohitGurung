@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS | Mohit Gurung</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Navigation bar (same on every page) -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top site-nav">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-code-slash me-2"></i>Mohit Gurung</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span
+          class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="full-stack.html">Full Stack Development</a></li>
+          <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link active" href="css.html">CSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <header class="page-hero">
+    <div class="container"><i class="bi bi-filetype-css display-4"></i>
+      <h1>CSS</h1>
+      <p class="lead mb-0">Cascading Style Sheets: the visual design of the web</p>
+    </div>
+  </header>
+  <main class="container py-5">
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card topic h-100">
+          <div class="card-body">
+            <h3 class="h5">What is CSS?</h3>
+            <p>CSS (Cascading Style Sheets) describes how HTML elements look: colours, fonts, spacing and layout.
+              "Cascading" means that when rules conflict, the browser follows an order of priority.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card topic h-100">
+          <div class="card-body">
+            <h3 class="h5">Why CSS is important</h3>
+            <p>CSS separates content (HTML) from design. One style sheet can control a whole website, which saves time,
+              keeps pages consistent and allows layouts to adapt to different screens.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card topic h-100">
+          <div class="card-body">
+            <h3 class="h5">Types of CSS</h3>
+            <ul>
+              <li><strong>Inline</strong>: <code>style=""</code> on one element.</li>
+              <li><strong>Internal</strong>: a <code>&lt;style&gt;</code> block in the page.</li>
+              <li><strong>External</strong>: a separate <code>.css</code> file linked with <code>&lt;link&gt;</code>.
+                This is best practice and is used in this portfolio.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card topic h-100">
+          <div class="card-body">
+            <h3 class="h5">Selectors and properties</h3>
+            <p>A selector chooses the element (<code>p</code>, <code>.class</code>, <code>#id</code>). Properties inside
+              curly braces set its style, for example <code>color: green;</code>.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card topic h-100">
+          <div class="card-body">
+            <h3 class="h5">Colours, backgrounds, fonts, borders</h3>
+            <p>Use <code>color</code> and <code>background-color</code> for colours, <code>background-image</code> for
+              pictures, <code>font-family</code> and <code>font-size</code> for text, and <code>border</code> and
+              <code>border-radius</code> for edges.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card topic h-100">
+          <div class="card-body">
+            <h3 class="h5">Box model</h3>
+            <p>Every element is a box: <strong>content</strong>, then <strong>padding</strong> (space inside), then
+              <strong>border</strong>, then <strong>margin</strong> (space outside). Understanding this helps to control
+              spacing precisely.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card topic h-100">
+          <div class="card-body">
+            <h3 class="h5">Flexbox and Grid</h3>
+            <p><strong>Flexbox</strong> arranges items in one direction (a row or a column). <strong>Grid</strong>
+              arranges items in rows and columns together. Use <code>display: flex;</code> or
+              <code>display: grid;</code> on the parent.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card topic h-100">
+          <div class="card-body">
+            <h3 class="h5">Responsive design</h3>
+            <p>Responsive design makes one page fit any screen. <strong>Media queries</strong> apply styles only at
+              certain widths, for example <code>@media (max-width: 768px) { ... }</code> for tablets and phones.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="my-4">
+      <h3 class="h6">Selectors, box model, flexbox and media query</h3>
+      <pre class="code"><code>/* External CSS example */
+h1 { color: #198754; font-family: Arial, sans-serif; }
+.box { margin: 20px; padding: 16px; border: 2px solid #198754; border-radius: 8px; }
+.row { display: flex; gap: 12px; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+@media (max-width: 768px) { .grid { grid-template-columns: 1fr; } }</code></pre>
+      <p>The heading becomes green. The box has space inside (padding), a border and space outside (margin).
+        <code>.row</code> places its children side by side; <code>.grid</code> makes three equal columns on large
+        screens and one column on small screens.</p>
+    </div>
+    <section class="demo my-5">
+      <h2 class="h3 mb-3"><i class="bi bi-play-circle-fill me-2"></i>Practical demonstration: Styled profile card with
+        hover effects</h2>
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <h3 class="h6">1. Working output</h3>
+          <div class="demo-output">
+            <style>
+              .pcard {
+                max-width: 260px;
+                margin: auto;
+                background: #fff;
+                border-radius: 16px;
+                padding: 24px;
+                text-align: center;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, .15);
+                transition: transform .3s, box-shadow .3s;
+                border-top: 5px solid #198754
+              }
+
+              .pcard:hover {
+                transform: translateY(-8px);
+                box-shadow: 0 12px 24px rgba(0, 0, 0, .25)
+              }
+
+              .pcard .avatar {
+                width: 80px;
+                height: 80px;
+                border-radius: 50%;
+                background: #198754;
+                color: #fff;
+                font-size: 2rem;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin: 0 auto 12px
+              }
+
+              .pcard button {
+                background: #198754;
+                color: #fff;
+                border: 0;
+                padding: 8px 20px;
+                border-radius: 20px;
+                transition: background .3s
+              }
+
+              .pcard button:hover {
+                background: #0f5132
+              }
+            </style>
+            <div class="pcard">
+              <div class="avatar">&#128100;</div>
+              <h4>Student Name</h4>
+              <p>Junior Full Stack Developer</p><button>Contact me</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <h3 class="h6">2. Source code (CSS)</h3>
+          <pre class="code"><code>.pcard{max-width:260px;margin:auto;background:#fff;border-radius:16px;padding:24px;text-align:center;box-shadow:0 4px 12px rgba(0,0,0,.15);transition:transform .3s,box-shadow .3s;border-top:5px solid #198754}
+.pcard:hover{transform:translateY(-8px);box-shadow:0 12px 24px rgba(0,0,0,.25)}
+.pcard .avatar{width:80px;height:80px;border-radius:50%;background:#198754;color:#fff;font-size:2rem;display:flex;align-items:center;justify-content:center;margin:0 auto 12px}
+.pcard button{background:#198754;color:#fff;border:0;padding:8px 20px;border-radius:20px;transition:background .3s}
+.pcard button:hover{background:#0f5132}
+
+/* HTML used */
+&lt;div class=&quot;pcard&quot;&gt;
+  &lt;div class=&quot;avatar&quot;&gt;&amp;#128100;&lt;/div&gt;
+  &lt;h4&gt;Student Name&lt;/h4&gt;
+  &lt;p&gt;Junior Full Stack Developer&lt;/p&gt;
+  &lt;button&gt;Contact me&lt;/button&gt;
+&lt;/div&gt;</code></pre>
+        </div>
+      </div>
+      <div class="row g-4 mt-1">
+        <div class="col-lg-6">
+          <h3 class="h6">3. How the code works</h3>
+          <p><code>border-radius</code> rounds the corners and <code>box-shadow</code> adds depth. The
+            <code>:hover</code> selector changes the card when the mouse is over it: it moves up 8px
+            (<code>transform</code>) and the shadow grows. <code>transition</code> makes the change smooth. Flexbox
+            centres the avatar icon.</p>
+        </div>
+        <div class="col-lg-6">
+          <h3 class="h6">4. What this proves</h3>
+          <p>I can apply selectors, the box model, colours, shadows, transitions and flexbox to create a professional,
+            interactive component.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- Footer -->
+  <footer class="site-footer pt-5 pb-3 mt-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-5">
+          <h5><i class="bi bi-code-slash me-2"></i>Mohit Gurung</h5>
+          <p class="small">A student ePortfolio showing what I have learned about the web, HTML, CSS, Bootstrap and
+            JavaScript.</p>
+          <div class="social"><a href="https://www.facebook.com" aria-label="Facebook" target="_blank" rel="noopener"><i
+                class="bi bi-facebook"></i></a><a href="https://www.instagram.com" aria-label="Instagram"
+              target="_blank" rel="noopener"><i class="bi bi-instagram"></i></a><a href="https://github.com"
+              aria-label="GitHub" target="_blank" rel="noopener"><i class="bi bi-github"></i></a><a
+              href="https://www.linkedin.com" aria-label="LinkedIn" target="_blank" rel="noopener"><i
+                class="bi bi-linkedin"></i></a></div>
+        </div>
+        <div class="col-md-3">
+          <h6>Quick links</h6>
+          <ul class="list-unstyled small">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="full-stack.html">Full Stack Development</a></li>
+            <li><a href="html.html">HTML</a></li>
+            <li><a href="css.html">CSS</a></li>
+            <li><a href="bootstrap.html">Bootstrap</a></li>
+            <li><a href="javascript.html">JavaScript</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h6>Get in touch</h6>
+          <ul class="list-unstyled small">
+            <li><a href="mailto:grgmohit236@gmail.com">grgmohit236@gmail.com</a></li>
+            <li>Bharatpur-19, Chitwan</li>
+            <li>ISMT College, Chitwan</li>
+          </ul>
+        </div>
+      </div>
+      <hr>
+      <p class="text-center small mb-0">&copy; <span id="year">2026</span> Mohit Gurung. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
