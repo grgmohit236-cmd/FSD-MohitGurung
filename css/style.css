@@ -1,0 +1,32 @@
+/* ===== Theme colours (green, white, dark) ===== */
+:root{--dark:#0b2a1e;--green:#198754;--light-green:#e8f5ee;--text:#1f2d27}
+html{scroll-behavior:smooth}  /* smooth scrolling */
+body{font-family:"Segoe UI",system-ui,Arial,sans-serif;color:var(--text);background:#f7faf8;line-height:1.7}
+.site-nav{background:var(--dark)}
+.site-nav .nav-link{border-radius:20px;padding:.4rem 1rem!important;transition:background .3s}
+.site-nav .nav-link:hover,.site-nav .nav-link.active{background:var(--green);color:#fff}
+.hero{background:linear-gradient(135deg,var(--dark),#145a3c);color:#fff;padding:5rem 0}
+.hero-img{max-width:420px;animation:float 4s ease-in-out infinite}
+.hero-photo{max-width:min(100%,400px);height:auto}
+@keyframes float{50%{transform:translateY(-12px)}}
+@media (prefers-reduced-motion:reduce){.hero-img{animation:none}html{scroll-behavior:auto}}
+.page-hero{background:linear-gradient(135deg,var(--dark),#145a3c);color:#fff;padding:3rem 0;text-align:center}
+.page-hero i{color:#6fdca3}
+.section-title{color:var(--dark);font-weight:700}
+.skill-card,.topic{border:0;border-radius:16px;transition:transform .3s,box-shadow .3s}
+.skill-card:hover,.topic:hover{transform:translateY(-6px);box-shadow:0 12px 24px rgba(0,0,0,.15)!important}
+.skill-icon{font-size:3rem;color:var(--green)}
+.topic{border-left:5px solid var(--green)!important;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.topic h3{color:var(--dark)}
+.demo{background:#fff;border-radius:16px;padding:1.5rem;box-shadow:0 2px 12px rgba(0,0,0,.1);border-top:5px solid var(--green)}
+.demo-output{background:var(--light-green);border-radius:12px;padding:1rem}
+pre.code{background:#10231a;color:#d5f5e3;padding:1rem;border-radius:12px;max-height:380px;overflow:auto;font-size:.82rem}
+.btn-success{background:var(--green);border-color:var(--green)}
+.btn:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #6fdca3;outline-offset:2px}
+.site-footer{background:var(--dark);color:#cfe8da}
+.site-footer a{color:#cfe8da;text-decoration:none}.site-footer a:hover{color:#fff;text-decoration:underline}
+.social a{font-size:1.4rem;margin-right:1rem;display:inline-block;transition:transform .3s}.social a:hover{transform:scale(1.25)}
+/* Full stack demo boxes */
+.fs-box{background:#fff;border:2px solid #bbb;border-radius:12px;padding:10px 4px;transition:all .3s}
+.fs-box i{font-size:1.8rem;color:var(--green)}
+.fs-box.active{border-color:var(--green);background:#d1f0e0;transform:scale(1.08)}
